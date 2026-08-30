@@ -10,7 +10,7 @@ If usb boot isn't working please check [youtube](https://www.youtube.com/results
 
 ## Installation
 
-1. Download the latest image from the [releases page](https://github.com/AlexJonker/rusty-dash/releases/latest).
+1. Download the latest image from the [releases page](https://github.com/nowa-dash/nowa/releases/latest).
 2. Flash the image to the SD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 
 ## First boot

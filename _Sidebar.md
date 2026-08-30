@@ -1,4 +1,4 @@
-**Rusty Dash**
+**nowa**
 
 - [[Home]]
 - [[Getting-Started|Getting Started]]
@@ -10,6 +10,5 @@
 
 ## External links
 
-- [GitHub](https://github.com/AlexJonker/rusty-dash)
-- [Releases](https://github.com/AlexJonker/rusty-dash/releases)
-- [Project page](https://alexjonker.dev/projects/rusty-dash)
+- [GitHub](https://github.com/nowa-dash/nowa)
+- [Releases](https://github.com/nowa-dash/nowa/releases)
