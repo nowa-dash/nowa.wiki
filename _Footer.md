@@ -1,0 +1,1 @@
+Rusty Dash — licensed under the [GPL-3.0](https://github.com/AlexJonker/rusty-dash/blob/main/LICENSE) · [github.com/AlexJonker/rusty-dash](https://github.com/AlexJonker/rusty-dash)
