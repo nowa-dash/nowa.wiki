@@ -31,7 +31,3 @@ nmtui
 | --- | --- |
 | `alarm` | `alarm` |
 | `root` | `root` |
-
-## Installing software
-
-If you want to install more software you can do so by using the preinstalled aur helper [paru](https://github.com/Morganamilo/paru)

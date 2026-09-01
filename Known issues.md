@@ -1,20 +1,6 @@
 # Known Issues
 
-## 1. `paru` errors when accessing the AUR
-
-**Symptoms:** errors when trying to install or sync packages from the AUR with `paru`.
-
-**Likely cause:** the clock on the Pi is wrong. The Pi has no real-time clock battery and cannot keep track of time while powered off, so after the car has been off the system time is out of sync. That breaks TLS-verified connections.
-
-**Fix:** run `chronyd` once while connected to WiFi and the time should be correct again:
-
-```sh
-sudo chronyd
-```
-
-Then retry the original `paru` command.
-
-## 2. Changing the language / locale
+## 1. Changing the language / locale
 
 **Symptoms:** `warning: locale not supported. C.UTF-8` message, or the system language doesn't change after setting a locale.
 
