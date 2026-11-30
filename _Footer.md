@@ -1,1 +1,0 @@
-nowa — licensed under the [GPL-3.0](https://github.com/nowa-dash/nowa/blob/main/LICENSE) · [github.com/nowa-dash/nowa](https://github.com/nowa-dash/nowa)
